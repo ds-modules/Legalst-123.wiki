@@ -1,0 +1,2 @@
+1. We may want to change out datasets; instead of Old Bailey Online we could use CaseLaw dataset (but it is very different and not nearly as labeled); instead of SFPD incidents we may try another city; we could try once again for California trial court disposition dataset (if they are willing to share); how about a law & literature dataset?
+2. we should refresh the problem sets to go along with the new data, which could be pretty radical if we go with CaseLaw or trial dispositions
