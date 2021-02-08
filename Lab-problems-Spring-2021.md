@@ -6,4 +6,16 @@ Lab 4: Fix lab 4 on probability and bootstrapping: it uses ANES 2016 Pilot Study
 
 Lab 5: we have to fix Lab 5-—not only was the jury selection problem a bit problematic (and Wilson did fix it but in a somewhat difficult way; I guess he followed Adhikari and DeNero?), but the t-test part was wrong. I made a solution for it on the Datahub in my own directory and pushed it to this repo (Large n Solutions_jon_, and there is additional explanation from Wilson in the Sp20 directory (Large_n_jon is the filename)
 
-Lab 7: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably
+Lab 7: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
+> Most built-in tiles (map styles) for folium have been deprecated, so if you want more fancy styles for your map, you'll have to import the styles yourself (it's not too much work).
+
+> A list of custom styles can be found here: http://leaflet-extras.github.io/leaflet-providers/preview/
+
+> To import the tile you want, copy the URL generated for the tile you select on the above website (it starts with 'https' and ends with '.png'). Paste this as a string in the "tiles" attribute for the folium map on Python. However, folium will also want attribution for the custom styling, so you need to pass any string into the "attr" attribute (this can literally be any string).
+
+> The full code for generating a map with custom styles is:
+
+> folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
+
+
+
