@@ -17,5 +17,7 @@ Lab 7: Mapbox Bright tiles no longer available except by gaining access to API, 
 
 > folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
 
-
-
+Lab 15: change in gensim requires change in syntax
+instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`
+instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi']) `
+and so on through--Ilya is going to fix this in Sp2021, I think
