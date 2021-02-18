@@ -1,12 +1,12 @@
-Lab 2: note: error in lab 2--wrong variable names for ANES 2016
+**Lab 2**: note: error in lab 2--wrong variable names for ANES 2016
 > ** Exercise 2**
 > To make sure you understand the loc, iloc, and drop functions, try selecting the columns V4002 to V4008 with only the first 3 rows:
 
-Lab 4: Fix lab 4 on probability and bootstrapping: it uses ANES 2016 Pilot Study and not ANES 2016 and so must be rewritten to use ANES 2016
+**Lab 4**: Fix lab 4 on probability and bootstrapping: it uses ANES 2016 Pilot Study and not ANES 2016 and so must be rewritten to use ANES 2016
 
-Lab 5: we have to fix Lab 5-—not only was the jury selection problem a bit problematic (and Wilson did fix it but in a somewhat difficult way; I guess he followed Adhikari and DeNero?), but the t-test part was wrong. I made a solution for it on the Datahub in my own directory and pushed it to this repo (Large n Solutions_jon_, and there is additional explanation from Wilson in the Sp20 directory (Large_n_jon is the filename)
+**Lab 5**: we have to fix Lab 5-—not only was the jury selection problem a bit problematic (and Wilson did fix it but in a somewhat difficult way; I guess he followed Adhikari and DeNero?), but the t-test part was wrong. I made a solution for it on the Datahub in my own directory and pushed it to this repo (Large n Solutions_jon_, and there is additional explanation from Wilson in the Sp20 directory (Large_n_jon is the filename)
 
-Lab 7: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
+**Lab 7**: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
 > Most built-in tiles (map styles) for folium have been deprecated, so if you want more fancy styles for your map, you'll have to import the styles yourself (it's not too much work).
 
 > A list of custom styles can be found here: http://leaflet-extras.github.io/leaflet-providers/preview/
@@ -17,7 +17,7 @@ Lab 7: Mapbox Bright tiles no longer available except by gaining access to API, 
 
 > folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
 
-Lab 15: change in gensim requires change in syntax
-instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`
-instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi']) `
+**Lab 15**: change in gensim requires change in syntax\n
+instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`\n
+instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`\n
 and so on through--Ilya is going to fix this in Sp2021, I think
