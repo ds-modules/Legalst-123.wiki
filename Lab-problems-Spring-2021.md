@@ -16,7 +16,19 @@
 > The full code for generating a map with custom styles is:
 
 > folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
-
+<br>
+**Lab 11 Math in SciPy**<br>
+lab solutions<br>
+syntax error in "integrate a normal distribution<br>
+`count, bins, ignored = plt.hist(s, 30, normed=True)`<br>
+should be<br>
+`count, bins, ignored = plt.hist(s, 30, density=True)`<br>
+math error right at the end in<br>
+Using the cdf, integrate the normal distribution from -0.5 to 0.5<br>
+`norm.cdf(0.5)`<br>
+should read<br>
+`norm.cdf(0.5)-norm.cdf(-0.5)`<br>
+<br>
 **Lab 15**: change in gensim requires change in syntax<br>
 instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`<br>
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
