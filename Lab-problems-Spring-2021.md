@@ -16,6 +16,7 @@
 > The full code for generating a map with custom styles is:
 
 > folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")<cr>
+
 <br>
 **Lab 11 Math in SciPy**<br>
 lab solutions<br>
