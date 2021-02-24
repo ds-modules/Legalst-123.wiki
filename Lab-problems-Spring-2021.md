@@ -15,9 +15,9 @@
 
 > The full code for generating a map with custom styles is:
 
-> folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")<cr>
-\
+> folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
 <br>
+***
 **Lab 11 Math in SciPy**<br>
 lab solutions<br>
 syntax error in "integrate a normal distribution<br>
