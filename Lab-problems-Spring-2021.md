@@ -29,7 +29,7 @@ Using the cdf, integrate the normal distribution from -0.5 to 0.5<br>
 should read<br>
 `norm.cdf(0.5)-norm.cdf(-0.5)`<br>
 <br>
-**Lab 15**: change in gensim requires change in syntax<br>
+**Lab 22 Word Embedding Models**<br> change in gensim requires change in syntax<br>
 instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`<br>
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
 and so on through--Ilya is going to fix this in Sp2021, I think
