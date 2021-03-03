@@ -40,5 +40,11 @@ and so on through--Ilya is going to fix this in Sp2021, I think
 fix the lab title to match the lab number (do this for all the labs!)<br>
 fix the labels for the scatterplots to match the model that is being graphed (now they all say they're OLS)<br>
 no reason to normalize the OLS regression model constructor function; do we need to do standard_scaler for it? does not appear so, and yet Scikit Learn says that Ridge and Lasso both assume standardized data<br>
+it looks like the calculations in the lab solutions use standardized data without using standard_scaler<br>
+in my own lab notebook, where I use standard_scaler, I get the same answers as in the solution notebook for the standardized features<br>
+but different answers for the unstandardized features<br>
+**so**, somehow, by default Scikit Learn is using the standardized features in the solution notebook<br>
+but I don't know how this could be<br>
+<br>
 
 
