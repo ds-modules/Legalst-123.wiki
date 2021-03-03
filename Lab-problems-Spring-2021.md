@@ -34,3 +34,11 @@ should read<br>
 instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`<br>
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
 and so on through--Ilya is going to fix this in Sp2021, I think
+<br>
+<br>
+**Lab 13 Model Selection**<br>
+fix the lab title to match the lab number (do this for all the labs!)<br>
+fix the labels for the scatterplots to match the model that is being graphed (now they all say they're OLS)<br>
+no reason to normalize the OLS regression model constructor function; do we need to do standard_scaler for it? does not appear so, and yet Scikit Learn says that Ridge and Lasso both assume standardized data<br>
+
+
