@@ -48,7 +48,7 @@ but I don't know how this could be<br>
 <br>
 **Lab 15 Text Preprocessing**<br>
 the student version of the lab displays the parsed sentence tree using `pretty` but it is very hard to read<br>
-the solution version tries to use `draw` but it cannot render the tree without being told where\ to display it ($DISPLAY environment variable)<br>
-it may be better to see if we can get the `draw` method for nltk to work or just leave that cell out of both student\ and solution versions<br>
+the solution version tries to use `draw` but it cannot render the tree without being told where to display it ($DISPLAY environment variable)<br>
+it may be better to see if we can get the `draw` method for nltk to work or just leave that cell out of both student and solution versions<br>
 <br>
 
