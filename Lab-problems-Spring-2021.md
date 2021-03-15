@@ -53,4 +53,10 @@ the student version of the lab displays the parsed sentence tree using `pretty` 
 the solution version tries to use `draw` but it cannot render the tree without being told where to display it ($DISPLAY environment variable)<br>
 it may be better to see if we can get the `draw` method for nltk to work or just leave that cell out of both student and solution versions<br>
 <br>
-
+**Lab 16: Bag of Words**<br>
+fix the syntax for the stopwords when using the CountVectorizer constructor function<br>
+`cv = CountVectorizer(stop_words = 'english')`
+`dtm = cv.fit_transform(tokens_list)`
+<br>
+I think that Scikit-learn just changed the syntax<br>
+<br>
