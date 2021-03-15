@@ -55,7 +55,7 @@ it may be better to see if we can get the `draw` method for nltk to work or just
 <br>
 **Lab 16: Bag of Words**<br>
 fix the syntax for the stopwords when using the CountVectorizer constructor function<br>
-`cv = CountVectorizer(stop_words = 'english')`
+`cv = CountVectorizer(stop_words = 'english')`<br>
 `dtm = cv.fit_transform(tokens_list)`
 <br>
 I think that Scikit-learn just changed the syntax<br>
