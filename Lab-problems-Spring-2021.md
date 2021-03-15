@@ -1,3 +1,5 @@
+**Fix the titles and numbering for all the labs<br>
+<br>
 **Lab 2**: note: error in lab 2--wrong variable names for ANES 2016
 > ** Exercise 2**
 > To make sure you understand the loc, iloc, and drop functions, try selecting the columns V4002 to V4008 with only the first 3 rows:
