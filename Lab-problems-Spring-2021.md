@@ -9,7 +9,7 @@
 **Lab 5**: we have to fix Lab 5-—not only was the jury selection problem a bit problematic (and Wilson did fix it but in a somewhat difficult way; I guess he followed Adhikari and DeNero?), but the t-test part was wrong. I made a solution for it on the Datahub in my own directory and pushed it to this repo (Large n Solutions_jon_, and there is additional explanation from Wilson in the Sp20 directory (Large_n_jon is the filename)
 
 **Lab 7**: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
-> Most built-in tiles (map styles) for folium have been deprecated, so if you want more fancy styles for your map, you'll have to import the styles yourself (it's not too much work).
+> Most built-in tiles (map styles) for folium have been deprecated, so if you want more fancy styles for your map, you'll have to import the styles yourself (it's not too much work).<br>
 
 > A list of custom styles can be found here: http://leaflet-extras.github.io/leaflet-providers/preview/
 
@@ -59,4 +59,7 @@ fix the syntax for the stopwords when using the CountVectorizer constructor func
 `dtm = cv.fit_transform(tokens_list)`
 <br>
 I think that Scikit-learn just changed the syntax<br>
+<br>
+**Lab 19 TF-IDF**<br>
+the labels for the confusion matrices for the SVM classifier are wrong (they just copy and paste "multinomial logisitic regression")<br>
 <br>
