@@ -63,3 +63,8 @@ I think that Scikit-learn just changed the syntax<br>
 **Lab 19 TF-IDF**<br>
 the labels for the confusion matrices for the SVM classifier are wrong (they just copy and paste "multinomial logisitic regression")<br>
 <br>
+**Lab 21 Neural Networks**<br>
+fitting the model takes more than 1GB of memory so given the current quota on Datahub the kernel dies every time<br>
+we need to either get more memory or have a preface to the lab that tells students to zip and download the lab folder and<br>
+run the lab locally!<br>
+<br>
