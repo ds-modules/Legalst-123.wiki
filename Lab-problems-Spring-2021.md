@@ -35,7 +35,7 @@ should read<br>
 **Lab 22 Word Embedding Models**<br> change in gensim requires change in syntax<br>
 instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`<br>
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
-and so on through--Ilya is going to fix this in Sp2021, I think
+and so on through, including changes to model parameter syntax--Ilya is going to fix this in Sp2021, I think
 <br>
 <br>
 **Lab 13 Model Selection**<br>
