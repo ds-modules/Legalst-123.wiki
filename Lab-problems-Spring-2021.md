@@ -74,4 +74,5 @@ also, there should be an explanation that 'n_estimators' is the number of trees 
 <br>
 <br>
 **Ilya thinks we should have a BERT lab in the text part of the class, which is true given the currency of BERT**<br>
+https://github.com/VincentK1991/BERT_summarization_1<br>
 <br>
