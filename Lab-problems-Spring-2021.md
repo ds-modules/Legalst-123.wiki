@@ -68,3 +68,10 @@ fitting the model takes more than 1GB of memory so given the current quota on Da
 we need to either get more memory or have a preface to the lab that tells students to zip and download the lab folder and<br>
 run the lab locally!<br>
 <br>
+**Lab 25 Ensemble Methods**<br>
+we search for the best set of parameters for the random forest model but then we don't use them in the model<br>
+also, there should be an explanation that 'n_estimators' is the number of trees in the forest<br>
+<br>
+<br>
+**Ilya thinks we should have a BERT lab in the text part of the class, which is true given the currency of BERT**<br>
+<br>
