@@ -1,6 +1,6 @@
 **Fix the titles and numbering for all the labs**<br>
 <br>
-**Lab 2**: note: error in lab 2--wrong variable names for ANES 2016
+✅ **Lab 2**: note: error in lab 2--wrong variable names for ANES 2016
 > ** Exercise 2**
 > To make sure you understand the loc, iloc, and drop functions, try selecting the columns V4002 to V4008 with only the first 3 rows:
 
@@ -8,7 +8,7 @@
 
 **Lab 5**: we have to fix Lab 5-—not only was the jury selection problem a bit problematic (and Wilson did fix it but in a somewhat difficult way; I guess he followed Adhikari and DeNero?), but the t-test part was wrong. I made a solution for it on the Datahub in my own directory and pushed it to this repo (Large n Solutions_jon_, and there is additional explanation from Wilson in the Sp20 directory (Large_n_jon is the filename)
 
-**Lab 7**: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
+✅ **Lab 7**: Mapbox Bright tiles no longer available except by gaining access to API, so use "Open Street Map" for tiles instead, probably. James Weichert from class suggested as follows.
 > Most built-in tiles (map styles) for folium have been deprecated, so if you want more fancy styles for your map, you'll have to import the styles yourself (it's not too much work).<br>
 
 > A list of custom styles can be found here: http://leaflet-extras.github.io/leaflet-providers/preview/
@@ -20,7 +20,7 @@
 > folium.Map([x_coord, y_coord], tiles="https...png", attr="Insert attribution here")
 <br>
 
-**Lab 11 Math in SciPy**<br>
+✅ **Lab 11 Math in SciPy**<br>
 lab solutions<br>
 syntax error in "integrate a normal distribution<br>
 `count, bins, ignored = plt.hist(s, 30, normed=True)`<br>
@@ -32,7 +32,7 @@ Using the cdf, integrate the normal distribution from -0.5 to 0.5<br>
 should read<br>
 `norm.cdf(0.5)-norm.cdf(-0.5)`<br>
 <br>
-**Lab 22 Word Embedding Models**<br> change in gensim requires change in syntax<br>
+✅ **Lab 22 Word Embedding Models**<br> change in gensim requires change in syntax<br>
 instead of `model.similarity('president','leadership')` use `model.wv.similarity('korea','nuclear')`<br>
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
 and so on through, including changes to model parameter syntax--Ilya is going to fix this in Sp2021, I think
@@ -48,7 +48,7 @@ but different answers for the unstandardized features<br>
 **so**, somehow, by default Scikit Learn is using the standardized features in the solution notebook<br>
 but I don't know how this could be<br>
 <br>
-**Lab 15 Text Preprocessing**<br>
+✅ **Lab 15 Text Preprocessing**<br>
 the student version of the lab displays the parsed sentence tree using `pretty` but it is very hard to read<br>
 the solution version tries to use `draw` but it cannot render the tree without being told where to display it ($DISPLAY environment variable)<br>
 it may be better to see if we can get the `draw` method for nltk to work or just leave that cell out of both student and solution versions<br>
@@ -60,7 +60,7 @@ fix the syntax for the stopwords when using the CountVectorizer constructor func
 <br>
 I think that Scikit-learn just changed the syntax<br>
 <br>
-**Lab 19 TF-IDF**<br>
+✅ **Lab 19 TF-IDF**<br>
 the labels for the confusion matrices for the SVM classifier are wrong (they just copy and paste "multinomial logisitic regression")<br>
 <br>
 **Lab 21 Neural Networks**<br>
