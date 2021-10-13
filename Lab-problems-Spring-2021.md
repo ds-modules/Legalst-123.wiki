@@ -1,4 +1,4 @@
-**Fix the titles and numbering for all the labs**<br>
+✅ **Fix the titles and numbering for all the labs**<br>
 <br>
 ✅ **Lab 2**: note: error in lab 2--wrong variable names for ANES 2016
 > ** Exercise 2**
