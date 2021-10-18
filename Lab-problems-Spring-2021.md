@@ -69,12 +69,12 @@ I think that Scikit-learn just changed the syntax<br>
 ✅ **Lab 19 TF-IDF**<br>
 the labels for the confusion matrices for the SVM classifier are wrong (they just copy and paste "multinomial logisitic regression")<br>
 <br>
-**Lab 21 Neural Networks**<br>
+✅ **Lab 21 Neural Networks**<br>
 fitting the model takes more than 1GB of memory so given the current quota on Datahub the kernel dies every time<br>
 we need to either get more memory or have a preface to the lab that tells students to zip and download the lab folder and<br>
 run the lab locally!<br>
 <br>
-**Lab 25 Ensemble Methods**<br>
+✅ **Lab 25 Ensemble Methods**<br>
 we search for the best set of parameters for the random forest model but then we don't use them in the model<br>
 also, there should be an explanation that 'n_estimators' is the number of trees in the forest<br>
 <br>
