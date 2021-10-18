@@ -37,8 +37,8 @@ instead of `model.similarity('president','leadership')` use `model.wv.similarity
 instead of `model.doesnt_match(['president', 'violent', 'leadership'])` use `model.wv.doesnt_match(['kenyatta', 'kimoon', 'kofi'])`<br>
 and so on through, including changes to model parameter syntax--Ilya is going to fix this in Sp2021, I think
 <br>
-<br>
-**Lab 13 Model Selection**<br>
+<be>
+✅ **Lab 13 Model Selection**<br>
 fix the lab title to match the lab number (do this for all the labs!)<br>
 fix the labels for the scatterplots to match the model that is being graphed (now they all say they're OLS)<br>
 no reason to normalize the OLS regression model constructor function; do we need to do standard_scaler for it? does not appear so, and yet Scikit Learn says that Ridge and Lasso both assume standardized data<br>
@@ -47,7 +47,13 @@ in my own lab notebook, where I use standard_scaler, I get the same answers as i
 but different answers for the unstandardized features<br>
 **so**, somehow, by default Scikit Learn is using the standardized features in the solution notebook<br>
 but I don't know how this could be<br>
-<br>
+<be>
+
+✅ **Lab 12 Regression**<be>
+similar to lab 13, OLS input is normalized but inputs for Ridge and Lasso are not. 
+add standard scaler for OLS, Ridge, and LASSO to be consistent with lab 13.
+<be>
+
 ✅ **Lab 15 Text Preprocessing**<br>
 the student version of the lab displays the parsed sentence tree using `pretty` but it is very hard to read<br>
 the solution version tries to use `draw` but it cannot render the tree without being told where to display it ($DISPLAY environment variable)<br>
