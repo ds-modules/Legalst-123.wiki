@@ -72,7 +72,8 @@ the labels for the confusion matrices for the SVM classifier are wrong (they jus
 ✅ **Lab 21 Neural Networks**<br>
 fitting the model takes more than 1GB of memory so given the current quota on Datahub the kernel dies every time<br>
 we need to either get more memory or have a preface to the lab that tells students to zip and download the lab folder and<br>
-run the lab locally!<br>
+run the lab locally!<be>
+added colab version which allows students 1) use GPU 2) avoid local tensorflow dependency issues
 <br>
 ✅ **Lab 25 Ensemble Methods**<br>
 we search for the best set of parameters for the random forest model but then we don't use them in the model<br>
