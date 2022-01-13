@@ -1,1 +1,1 @@
-List each lab problem as a separate paragraph with a <cr> in between
+List each lab problem as a separate paragraph with a paragraph in between
