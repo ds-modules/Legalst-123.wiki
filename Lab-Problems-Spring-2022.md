@@ -4,5 +4,10 @@ List each lab problem as a separate paragraph with a paragraph in between<p>
 <p>
 **Lab 8** (choropleth maps): fix **choropleth** dead link in "Choropleths are a mapping technique that are popular among data scientists because they use color to display statistical information. Generally, choropleths shade geographic regions by intensity of some measure (in our case, unemployment rates). Consult the documentation here: https://python-visualization.github.io/folium/docs-v0.5.0/modules.html"<p.
 <p>
+> > new link: https://python-visualization.github.io/folium/modules.html<p>
+<p>
 **Lab 8** (choropleth): also fix subsequent cell step 1 dead links "Consult the branca colormap documentation, and scroll down to ln 18: https://github.com/python-visualization/folium/blob/master/examples/Colormaps.ipynb. To generally see how colormap's syntax works, see here: https://python-visualization.github.io/branca/colormap.html"<p>
 <p>
+> > new links:<p>
+> > > Branca colormap documentation https://python-visualization.github.io/branca/colormap.html#colormap <p>
+> > > Branca colormap examples and syntax https://python-visualization.github.io/folium/quickstart.html#Styling-function <p>
