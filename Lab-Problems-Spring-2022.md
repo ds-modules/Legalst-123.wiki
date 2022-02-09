@@ -2,3 +2,5 @@ List each lab problem as a separate paragraph with a paragraph in between<p>
 <p>
 Lab 05: Although some of the larger problems with the lab are fixed, Student's t is not the right hypothesis test to perform when you are talking about population proportions as we are in the jury selection example. In a case like that, for which we know the expected frequency of the groups in the population, the Chi-square test is the right test for significance. To fix this we can either use a Chi-square test or we can use the technique that Adhikari and DeNero use in the Data 8 text and create a "Total Variation Distance" statistic and see how it is distributed. Alternatively, we can just do t-tests with partisans and feeling thermometers, as in the _jon solutions.<p>
 <p>
+Lab 8 (choropleth maps): fix step 1 dead links "Consult the branca colormap documentation, and scroll down to ln 18: https://github.com/python-visualization/folium/blob/master/examples/Colormaps.ipynb. To generally see how colormap's syntax works, see here: https://python-visualization.github.io/branca/colormap.html"<p>
+<p>
