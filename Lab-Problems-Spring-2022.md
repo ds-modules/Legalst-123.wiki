@@ -11,3 +11,6 @@ List each lab problem as a separate paragraph with a paragraph in between<p>
 > > new links:<p>
 > > > Branca colormap documentation https://python-visualization.github.io/branca/colormap.html#colormap <p>
 > > > Branca colormap examples and syntax https://python-visualization.github.io/folium/quickstart.html#Styling-function <p>
+<p>
+**Lab 9** (heat map): fix comment after the Key Note section where the explanation says that we are plotting points about [48,5] when we are actually plotting them around that spot in Kansas.<p>
+<p>
