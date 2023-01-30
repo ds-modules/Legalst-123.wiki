@@ -4,6 +4,7 @@
 3. Lab 2 (problems notebook) has a rogue cell that talks about an "incidents" dataframe that must be left over from the first version of the lab. This cell should be deleted.
 4. Lab 3 question 1 on scatterplots--solution says that both response sets cluster toward zero, but it actually means they do strongly agree so take out the "not"
 5. Lab 5 Central Limit Theorem -- we are not talking about liberal respondents, we are talking about all respondents' feeling thermometer scores for "liberals"
+6. Lab 5 Central Limit Theorem --the jury example from Data 8 just does not work; you could use a z-test to talk about proportions, or you could do what Wilson does last and ask how likely it would be to draw the number of Black jurors actually on the panel at random given the known population proportion, or you could use a Chi-squared test. The last bit goes ahead and does hypothesis testing with Student's t statistic in any case, so we could omit the jury proportions part of the lab, although it does one useful thing by demonstrating how to create a synthetic dataset using bootstrapping and then testing the hypothesis against that.
 
 ### Things to consider
 1. We may want to change out datasets; instead of Old Bailey Online we could use CaseLaw dataset (but it is very different and not nearly as labeled); instead of SFPD incidents we may try another city; we could try once again for California trial court disposition dataset (if they are willing to share); how about a law & literature dataset?
