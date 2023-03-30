@@ -8,6 +8,8 @@
 7. Lab 8 Step 1 documentation link is broken.
 8. Lab 9 last cell crediting Adithya should be a markdown cell in the student notebook.
 9. Lab 9 solutions and student notebook--the heatmap with the random distribution centered at [48,5] on the old lab is now centered on the Continental US centroid, so fix the comment in the cell to reflect that change.
+10. Lab 20 solutions
+11. Lab 21 fix broken image links, remove link to Colab since it can now run on Datahub
 
 ### Things to consider
 1. We may want to change out datasets; instead of Old Bailey Online we could use CaseLaw dataset (but it is very different and not nearly as labeled); instead of SFPD incidents we may try another city; we could try once again for California trial court disposition dataset (if they are willing to share); how about a law & literature dataset?
