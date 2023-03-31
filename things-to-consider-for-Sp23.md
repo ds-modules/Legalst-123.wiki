@@ -8,7 +8,7 @@
 7. Lab 8 Step 1 documentation link is broken.
 8. Lab 9 last cell crediting Adithya should be a markdown cell in the student notebook.
 9. Lab 9 solutions and student notebook--the heatmap with the random distribution centered at [48,5] on the old lab is now centered on the Continental US centroid, so fix the comment in the cell to reflect that change.
-10. Lab 20 solutions
+10. Lab 20 solutions originally tried to separate types of campaign communication rather than candidates by location on principal components axes; I think types are easier to separate than candidates
 11. Lab 21 fix broken image links, remove link to Colab since it can now run on Datahub
 
 ### Things to consider
