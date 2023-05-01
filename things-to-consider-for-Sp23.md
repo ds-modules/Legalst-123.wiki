@@ -12,11 +12,11 @@
 11. Lab 21 fix broken image links, remove link to Colab since it can now run on Datahub
 
 ### Things to consider
-1. Labs need to
-a) introduce Pandas intensively prior to start of semester
-b) introduce classification earlier, probably with logistic classifiers right after the introduction of OLS regression
-c) talk more about data splitting (independence assumption not true for training and validation sets the way we do it)
-d) give students more practice with data cleaning (perhaps by using a traffic stop dataset, which could also be used to try classification)
+1. Labs need to<p>
+a) introduce Pandas intensively prior to start of semester<p>
+b) introduce classification earlier, probably with logistic classifiers right after the introduction of OLS regression<p>
+c) talk more about data splitting (independence assumption not true for training and validation sets the way we do it)<p>
+d) give students more practice with data cleaning (perhaps by using a traffic stop dataset, which could also be used to try classification)<p>
 e) introduce EDA earlier with summary stats, null proportions, and then visualization, perhaps
 2. We may want to change out datasets; instead of Old Bailey Online we could use CaseLaw dataset (but it is very different and not nearly as labeled); instead of SFPD incidents we may try another city; we could try once again for California trial court disposition dataset (if they are willing to share) instead of New York; how about a law & literature dataset?
 3. we should refresh the problem sets to go along with the new data, which could be pretty radical if we go with CaseLaw or trial dispositions
