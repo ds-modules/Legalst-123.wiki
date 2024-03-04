@@ -6,3 +6,5 @@
 * Lab 8 -- fix the last map to specify `Choropleth` class rather than GeoJSON; make sure the prompts are clear and have updated links to Folium
 
 * Lab 12 -- where students add the color codes for the race categories in the traffic stop data, use something more pythonic than looping through list and dataframe; probably series.map or series.apply would be best (.map takes a dictionary as an argument)
+
+* Labs 13 & 14 -- Geopandas and rtree packages are added to Datahub image. You can do pip install instead of !pip install going forward
