@@ -10,3 +10,5 @@
 * Labs 13 & 14 -- Geopandas and rtree packages are added to Datahub image. You can do pip install instead of !pip install going forward
 
 * Lab 14 -- the text underneath the Titanic decision tree mistakenly says that the 8 year old boy would be expected to survive; in fact, his chances of survival are only 5%.
+
+* Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])
