@@ -1,3 +1,4 @@
+* update estimated times with a range (e.g. 45 min to 3 hr)
 * All Nashville labs -- remove outlying age data (suspect age == 100)
 * Lab 6 -- Need to add a section where we use all the variables in their actual units, rather than as scaled with mean zero and unit variance, then run an OLS regression where regress bike rentals on some combo of dummy variables and interval and ratio variables and report it out using something like [Statsmodels](https://www.statsmodels.org/dev/generated/statsmodels.regression.linear_model.OLS.html). Note that the bike rental data has already scaled its variables to range from 0 to 1, but that it encodes categorical variables as integers, and the Modules Team just left them that way as regressors. The lab does two important things--data splitting, scaling for ML problems, and overfitting, and so we should keep that in Lab 6 and maybe just start with the causal interpretation of OLS.
 
