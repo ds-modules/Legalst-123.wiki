@@ -14,4 +14,4 @@
 
 * Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])
 
-* Lab 19 -- typo: "retraining" should read "retaining"
+* Lab 19 -- The tf-idf featurization is also a model, and so really we should split the data, train the tf-idf model on the training set, and then transform the validation and test sets using the fitted model. typos: "retraining" should read "retaining"
