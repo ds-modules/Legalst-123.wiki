@@ -14,4 +14,4 @@
 
 * Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])
 
-* Lab 19 -- specify Linear Support Vector Classifier; typos: "retraining" should read "retaining"
+* Lab 19 -- include a markdown cell on Naive Bayes classifiers; specify Linear Support Vector Classifier; typos: "retraining" should read "retaining"
