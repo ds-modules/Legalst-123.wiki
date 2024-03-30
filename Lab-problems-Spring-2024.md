@@ -15,3 +15,5 @@
 * Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])
 
 * Lab 19 -- include a markdown cell on Naive Bayes classifiers; specify Linear Support Vector Classifier; typos: "retraining" should read "retaining"
+
+* Lab 20 -- typo in PCA section right before tf-idf vectorization, where 'clean_text' is my own coinage and the lab prompt says 'lower_text'
