@@ -17,3 +17,5 @@
 * Lab 19 -- include a markdown cell on Naive Bayes classifiers; specify Linear Support Vector Classifier; typos: "retraining" should read "retaining"
 
 * Lab 20 -- typo in PCA section right before tf-idf vectorization, where 'clean_text' is my own coinage and the lab prompt says 'lower_text'
+
+* Lab 22 -- extra solution boxes in lab notebook
