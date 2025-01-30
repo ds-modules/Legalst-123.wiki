@@ -1,1 +1,1 @@
-* Lab 4: change terminology in lab notebook from "violation" to "citation for moving traffic violation" in comment in the code; add instructions for how to create the two dataframes from the time-series dataframe in question 3.6
+* Lab 4: change terminology in lab notebook from "violation" to "citation for moving traffic violation" in comment in the code
