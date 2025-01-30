@@ -1,1 +1,1 @@
-* Lab 4: change terminology in lab notebook from "violation" to "citation for moving traffic violation" in comment in the code
+* Lab 
