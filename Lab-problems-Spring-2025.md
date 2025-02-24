@@ -1,1 +1,1 @@
-* Lab 
+* Lab 10 -- typos in instructions: states_data instead of states; Social Sciences instead of Barrows
