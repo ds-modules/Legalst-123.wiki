@@ -7,7 +7,7 @@
 <s>* Lab 7 -- Fix outdated references to buildings ('Barrows Hall'). Give notice about tileset behavior, e.g. 1) there is no default tileset when you are using Datahub from off campus (at least not for me), and you have to give a custom tileset and attribution; 2) Stamen Toner will run in web applications on registered servers (e.g. Datahub) but if you download your Python notebook as html, you can no longer call the Stamen Toner tiles when you open the html file in a web browser and it will give you a 404 error; 3) sometimes Datahub has problems rendering map layers, and so you may need to restart the kernel and run the whole thing to have it display (and it can disappear again sometimes)</s>
 
 
-* Lab 8 -- fix the last map to specify `Choropleth` class rather than GeoJSON; make sure the prompts are clear and have updated links to Folium
+<s>* Lab 8 -- fix the last map to specify `Choropleth` class rather than GeoJSON; make sure the prompts are clear and have updated links to Folium</s>
 
 * Lab 12 -- where students add the color codes for the race categories in the traffic stop data, use something more pythonic than looping through list and dataframe; probably series.map or series.apply would be best (.map takes a dictionary as an argument)
 
