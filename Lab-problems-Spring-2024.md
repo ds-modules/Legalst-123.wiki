@@ -15,7 +15,7 @@
 
 <s>* Lab 14 -- the text underneath the Titanic decision tree mistakenly says that the 8 year old boy would be expected to survive; in fact, his chances of survival are only 5%.</s>
 
-* Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])
+<s>* Lab 17 -- several typos that are legacies of the old version of the lab (e.g., trials['hits'][:100])</s>
 
 * Lab 19 -- include a markdown cell on Naive Bayes classifiers; specify Linear Support Vector Classifier; typos: "retraining" should read "retaining"
 
