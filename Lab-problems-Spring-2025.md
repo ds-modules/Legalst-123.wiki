@@ -1,3 +1,4 @@
 * Lab 10 -- typos in instructions: states_data instead of states; Social Sciences instead of Barrows
 * Lab 17 -- references to url's for Old Bailey Online's API are outdated; makes sure to telegraph to students they need to use the API endpoint url
 * Lab 20 -- first Latent Semantic Analysis cell should be about candidates rather than about types of campaign speech
+* Labs 22 & 23 -- gensim does not agree with current version of numpy and so must revert to numpy == 1.5; Datahub says that it will try to fix this incompatibility. Note that this often requires a kernel restart since something happens behind the scenes to bring NumPy back to current version. **Ask Datahub in Fall if they can ensure that these labs will work!**
