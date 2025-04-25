@@ -1,3 +1,4 @@
+* each lab notebook: typos, estimated time
 * Lab 10 -- typos in instructions: states_data instead of states; Social Sciences instead of Barrows
 * Lab 17 -- references to url's for Old Bailey Online's API are outdated; makes sure to telegraph to students they need to use the API endpoint url; note that BeautifulSoup now wants you to specify an "xml" parser and to install the `lxml` parser (see https://www.crummy.com/software/BeautifulSoup/bs4/doc/#parsing-xml)
 * Lab 20 -- first Latent Semantic Analysis cell should be about candidates rather than about types of campaign speech
