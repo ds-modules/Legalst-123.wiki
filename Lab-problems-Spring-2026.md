@@ -1,0 +1,1 @@
+* Lab 7 instructions on identifying states visited: the Python method is .lower(), not .tolower()
